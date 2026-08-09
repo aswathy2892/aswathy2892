@@ -24,10 +24,10 @@
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=flat&logo=.net&logoColor=white)
 
 **Microsoft Dynamics & CRM**<br>
-<img src="https://img.shields.io/badge/Dynamics%20365-002050?style=flat&logo=windows&logoColor=white" alt="Dynamics 365">
+![Dynamics 365](https://img.shields.io/badge/Dynamics%20365-002050?style=flat&logo=microsoft&logoColor=white)
 
 **Reporting & Database**<br>
-<img src="https://img.shields.io/badge/SSRS-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SSRS">
+![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 
 **Tools & Platforms**  
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat&logo=visual-studio&logoColor=white)
