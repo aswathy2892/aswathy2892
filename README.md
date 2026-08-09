@@ -24,7 +24,7 @@
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=flat&logo=.net&logoColor=white)
 
 **Microsoft Dynamics & CRM**<br>
-<img src="https://img.shields.io/badge/Dynamics%20365-002050?style=flat&logo=microsoftdynamics365&logoColor=white" alt="Dynamics 365">
+<img src="https://img.shields.io/badge/Dynamics%20365-002050?style=flat&logo=windows&logoColor=white" alt="Dynamics 365">
 
 **Reporting & Database**<br>
 <img src="https://img.shields.io/badge/SSRS-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SSRS">
