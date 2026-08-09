@@ -23,6 +23,21 @@
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat&logo=.net&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=flat&logo=.net&logoColor=white)
 
+**Microsoft Dynamics 365 / Power Platform**
+- Dynamics 365 CRM
+- Dataverse
+- Model-driven Apps
+- Solutions & Solution Management
+- Power Automate
+- Business Rules
+- Workflows
+- Plugins & Custom APIs
+- JavaScript / Form Scripting
+- Web API
+- Security Roles
+- SSRS Reports
+- FetchXML
+
 **Tools & Platforms**  
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat&logo=visual-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
