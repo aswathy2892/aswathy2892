@@ -29,9 +29,9 @@
 ![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat&logo=postman&logoColor=white)
 ![Web API](https://img.shields.io/badge/Web%20API-512BD4?style=flat&logo=.net&logoColor=white)
 
-**Testing**
-![xUnit](https://img.shields.io/badge/xUnit-5E5E5E?style=flat&logo=xunit&logoColor=white)
-![NUnit](https://img.shields.io/badge/NUnit-25A162?style=flat&logo=nunit&logoColor=white)
+**Testing**<br>
+![xUnit](https://img.shields.io/badge/xUnit-5E5E5E?style=flat&logoColor=white)
+![NUnit](https://img.shields.io/badge/NUnit-25A162?style=flat&logoColor=white)
 
 **Microsoft Dynamics & CRM**<br>
 ![Dynamics 365](https://img.shields.io/badge/Dynamics%20365-002050?style=flat&logo=microsoft&logoColor=white)
