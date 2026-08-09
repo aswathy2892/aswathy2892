@@ -22,7 +22,7 @@
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat&logo=blazor&logoColor=white)
 ![Razor Pages](https://img.shields.io/badge/Razor_Pages-68217A?style=flat&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat&logo=.net&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=flat&logo=.net&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=flat&logo=.net&logoColor=white)<br>
 ![Entity Framework Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=.net&logoColor=white)
 ![AutoMapper](https://img.shields.io/badge/AutoMapper-BE3C9D?style=flat&logoColor=white)
 
@@ -51,7 +51,7 @@
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)<br>
 ![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat&logo=windows&logoColor=white)
 ![Azure Virtual Machines](https://img.shields.io/badge/Azure%20Virtual%20Machines-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
