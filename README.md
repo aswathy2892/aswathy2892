@@ -23,10 +23,10 @@
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat&logo=.net&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=flat&logo=.net&logoColor=white)
 
-**Microsoft Dynamics & CRM**
+**Microsoft Dynamics & CRM**<br>
 ![Dynamics 365](https://img.shields.io/badge/Dynamics%20365-002050?style=flat&logo=microsoft&logoColor=white)
 
-**Reporting & Database**
+**Reporting & Database**<br>
 ![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=flat&logo=microsoft&logoColor=white)
 
 **Tools & Platforms**  
