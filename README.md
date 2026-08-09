@@ -26,7 +26,7 @@
 ![Entity Framework Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=.net&logoColor=white)
 ![AutoMapper](https://img.shields.io/badge/AutoMapper-BE3C9D?style=flat&logoColor=white)
 
-**APIs & Authentication**
+**APIs & Authentication**<br>
 ![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat&logo=postman&logoColor=white)
 ![Web API](https://img.shields.io/badge/Web%20API-512BD4?style=flat&logo=.net&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
