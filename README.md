@@ -59,12 +59,17 @@
 
 <table>
   <tr>
-    <td>
-      <a href="https://www.credly.com/badges/c9771ed0-ff5e-41d5-a43c-9671d911cb41"><img alt="Oracle Database 12c Administrator Certified Professional badge" src="https://images.credly.com/images/c6186549-581e-4b50-bbc6-df3374557c96/linkedin_thumb_Oracle_Professional_Badge__1_.png" width="110"></a>
+    <td align="center" width="260">
+      <a href="https://www.credly.com/badges/c9771ed0-ff5e-41d5-a43c-9671d911cb41"><img alt="Oracle Database 12c Administrator Certified Professional badge" src="https://images.credly.com/images/c6186549-581e-4b50-bbc6-df3374557c96/linkedin_thumb_Oracle_Professional_Badge__1_.png" width="130"></a>
+      <br><b>Oracle Database 12c Administrator Certified Professional</b>
     </td>
-    <td>
-      <b>Oracle Database 12c Administrator Certified Professional</b><br>
-      Oracle · <a href="https://www.credly.com/badges/c9771ed0-ff5e-41d5-a43c-9671d911cb41">Verify on Credly</a>
+    <td align="center" width="260">
+      <a href="https://www.credly.com/badges/0f22484f-e7a2-49aa-9fe1-8b955900a03f"><img alt="Oracle Database 12c Administrator Certified Associate badge" src="https://images.credly.com/images/2f0377a2-fa5a-4266-9f5e-8549282fffe5/linkedin_thumb_Oracle_Associates_Badge__1_.png" width="130"></a>
+      <br><b>Oracle Database 12c Administrator Certified Associate</b>
+    </td>
+    <td align="center" width="260">
+      <a href="https://www.credly.com/badges/513f6c46-7f67-4766-a011-ac40e3434ee8"><img alt="Oracle Database SQL Certified Associate badge" src="https://images.credly.com/images/13a2043a-12e9-4e5d-aed0-6083534b84fe/linkedin_thumb_07_SQL_Associate__1_.png" width="130"></a>
+      <br><b>Oracle Database SQL Certified Associate</b>
     </td>
   </tr>
 </table>
