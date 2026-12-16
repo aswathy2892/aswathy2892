@@ -55,6 +55,21 @@
 ![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat&logo=windows&logoColor=white)
 ![Azure Virtual Machines](https://img.shields.io/badge/Azure%20Virtual%20Machines-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
+## 🎓 Certifications
+
+<table>
+  <tr>
+    <td>
+      <a href="https://www.credly.com/badges/c9771ed0-ff5e-41d5-a43c-9671d911cb41"><img alt="Oracle Database 12c Administrator Certified Professional badge" src="https://images.credly.com/images/c6186549-581e-4b50-bbc6-df3374557c96/linkedin_thumb_Oracle_Professional_Badge__1_.png" width="110"></a>
+    </td>
+    <td>
+      <b>Oracle Database 12c Administrator Certified Professional</b><br>
+      Oracle · <a href="https://www.credly.com/badges/c9771ed0-ff5e-41d5-a43c-9671d911cb41">Verify on Credly</a>
+    </td>
+  </tr>
+</table>
+
+
 ## 🌟 Featured Projects
 
 ### [Job Portal Web API](https://github.com/aswathy2892/job-portal-webapi)  
